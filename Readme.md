@@ -1,6 +1,6 @@
-Welcome to the pgorod.github.io wiki!
+Welcome to the **[pgorod.github.io](https://pgorod.github.io)** wiki!
 
-This is a Github repository that produces a website at gorod.github.io where I post about SuiteCRM.
+This is a Github repository that produces a website at [pgorod.github.io](https://pgorod.github.io) where I post about SuiteCRM.
 
 The site is made with Jekyll and you can clone it and edit it yourself, submitting pull requests.
 
