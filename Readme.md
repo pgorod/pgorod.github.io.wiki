@@ -16,3 +16,5 @@ git push origin master
 ```
 
 This assumes you already created a remote called `origin` for the appropriate Github project.
+
+The work in this site is licensed under a [Creative Commons Attribution-NonCommercial 4.0 International License](http://creativecommons.org/licenses/by-nc/4.0/).
